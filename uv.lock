@@ -1059,6 +1059,7 @@ dependencies = [
     { name = "dotenv" },
     { name = "langchain-community" },
     { name = "langchain-core" },
+    { name = "langchain-openai" },
     { name = "langchain-pinecone" },
     { name = "langchain-text-splitters" },
 ]
@@ -1068,6 +1069,7 @@ requires-dist = [
     { name = "dotenv", specifier = ">=0.9.9" },
     { name = "langchain-community", specifier = ">=0.4.1" },
     { name = "langchain-core", specifier = ">=1.2.19" },
+    { name = "langchain-openai", specifier = ">=1.1.11" },
     { name = "langchain-pinecone", specifier = ">=0.2.13" },
     { name = "langchain-text-splitters", specifier = ">=1.1.1" },
 ]
